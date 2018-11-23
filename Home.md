@@ -13,7 +13,7 @@
 - [ ] #books reviews/user (D)
 - [ ] #Kindle reviews/user (D)
 ##
-- [ ] Average # reviews per user for both mediums (X)
+- [x] Average # reviews per user for both mediums (X)
 - [ ] Difference of number of reviews per user for both mediums (X)
 - [ ] Difference of grades for both mediums (X)
 ##
