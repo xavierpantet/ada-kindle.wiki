@@ -17,8 +17,8 @@
 - [ ] Difference of number of reviews per user for both mediums (X)
 - [ ] Difference of grades for both mediums (X)
 ##
-- [] Distribution __only books__ ratings (plotdist)
-- [] Distribution __only Kindle__ ratings (plotdist)
+- [ ] Distribution __only books__ ratings (plotdist)
+- [ ] Distribution __only Kindle__ ratings (plotdist)
 - [x] Distribution __mixed users__ with respect to medium (plotdist)
 
 # Milestone 3 (due some day in December)
