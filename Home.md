@@ -1,14 +1,14 @@
 # Milestone 1 (due Sun 4th Nov)
 - [x] Write `README.md`
 # Milestone 2 (due Sun 25th Nov)
-- [x] #users books (stat)
+- [x] #users books (count)
 - [x] #users __only__ books (count)
-- [x] #users Kindle (stat)
+- [x] #users Kindle (count)
 - [x] #users __only__ Kindle (count)
 - [x] #users Kindle + books (count)
 ##
-- [ ] Books reviews mean, variance and boxplots (D)
-- [ ] Kindle reviews mean, variance and boxplots (D)
+- [ ] Books reviews mean, variance and boxplots (D) (mean, variance and count in stat)
+- [ ] Kindle reviews mean, variance and boxplots (D) (mean, variance and count in stat)
 ##
 - [ ] #books reviews/user (D)
 - [ ] #Kindle reviews/user (D)
